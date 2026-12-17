@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 230" width="430" height="230" role="img">
+<title>GamerFlow — Jogadores registram o progresso nas campanhas, avaliam jogos e comentam as publicações de outros jogadores. (React, TypeScript, Vite)</title>
+<style>
+text {font-family: Cascadia Mono,Consolas,SFMono-Regular,Menlo,monospace}
+.sans {font-family: "Segoe UI",Inter,Roboto,Arial,sans-serif}
+@keyframes blink {50%{opacity:0}}
+@keyframes fade {from{opacity:.30;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:no-preference) {
+.blink {animation:blink 1.3s steps(1,end) infinite}
+.appear {animation:fade .6s ease-out backwards}
+}
+</style>
+<style>
+.small {display:none}
+@media (max-width:275px) {.large {display:none} .small {display:inline}}
+</style>
+<g class="large">
+<defs>
+<radialGradient id="glow" cx="98%" cy="0" r="91%"><stop stop-color="#a78bfa" stop-opacity=".16"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+<linearGradient id="beam"><stop stop-color="#a78bfa" stop-opacity="0"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+<clipPath id="inside"><rect width="430" height="230" rx="12"/></clipPath>
+</defs>
+<style>@keyframes move {0%{transform:translateX(-170px)}70%,100%{transform:translateX(432px)}}
+@media (prefers-reduced-motion:no-preference) {.beam {animation:move 5s ease-in-out infinite}}</style><rect x="0.5" y="0.5" width="429" height="229" rx="12" fill="#11131b" stroke="#292d41" />
+<rect x="0" y="0" width="430" height="230" rx="12" fill="url(#glow)" stroke="none" />
+<g clip-path="url(#inside)"><rect x="0" y="0" width="160" height="3" rx="0" fill="url(#beam)" stroke="none" class="beam"/>
+</g><text x="24" y="36" font-size="11.8" font-weight="700" text-anchor="start" letter-spacing="2" fill="#a78bfa" >REDE SOCIAL · JOGOS</text>
+<text class="sans" x="24" y="72" font-size="26" font-weight="800" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >GamerFlow</text>
+<rect x="337.8" y="20" width="68.2" height="23" rx="12" fill="#4ade80" stroke="#4ade80" fill-opacity=".1" stroke-opacity=".5"/>
+<circle cx="350.8" cy="31.5" r="4" fill="#4ade80" class="blink"/><text x="361.8" y="35.5" font-size="11.2" font-weight="700" text-anchor="start" letter-spacing="0.8" fill="#4ade80" >FORK</text>
+<text class="sans" x="24" y="104" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" fill="#bfc3d5" >Jogadores registram o progresso nas campanhas,</text>
+<text class="sans" x="24" y="127" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" fill="#bfc3d5" >avaliam jogos e comentam as publicações de</text>
+<text class="sans" x="24" y="150" font-size="15.5" font-weight="400" text-anchor="start" letter-spacing="0" fill="#bfc3d5" >outros jogadores.</text>
+<rect x="24" y="185" width="58.5" height="25" rx="13" fill="#a78bfa" stroke="#a78bfa" fill-opacity=".12" stroke-opacity=".46"/>
+<text x="53.25" y="202" font-size="12" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#a78bfa" >React</text>
+<rect x="89.5" y="185" width="96.0" height="25" rx="13" fill="#a78bfa" stroke="#a78bfa" fill-opacity=".12" stroke-opacity=".46"/>
+<text x="137.5" y="202" font-size="12" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#a78bfa" >TypeScript</text>
+<rect x="192.5" y="185" width="51.0" height="25" rx="13" fill="#a78bfa" stroke="#a78bfa" fill-opacity=".12" stroke-opacity=".46"/>
+<text x="218.0" y="202" font-size="12" font-weight="600" text-anchor="middle" letter-spacing="0" fill="#a78bfa" >Vite</text>
+
+</g>
+<g class="small"><rect x="0.5" y="0.5" width="429" height="229" rx="12" fill="#11131b" stroke="#292d41" />
+<rect x="22" y="24" width="85" height="6" rx="3" fill="#a78bfa" stroke="none" />
+<text class="sans" x="26" y="88" font-size="40" font-weight="800" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >GamerFlow</text>
+<text class="sans" x="26" y="140" font-size="29" font-weight="500" text-anchor="start" letter-spacing="0" fill="#bfc3d5" >Rede social de jogos</text>
+<text x="26" y="198" font-size="26" font-weight="600" text-anchor="start" letter-spacing="0" fill="#a78bfa" >React · TypeScript</text>
+</g>
+</svg>

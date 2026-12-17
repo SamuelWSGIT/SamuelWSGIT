@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190" width="280" height="190" role="img">
+<title>Front-end · Alura · 13 cursos · JavaScript, acessibilidade e arquitetura CSS.</title>
+<style>
+text {font-family: Cascadia Mono,Consolas,SFMono-Regular,Menlo,monospace}
+.sans {font-family: "Segoe UI",Inter,Roboto,Arial,sans-serif}
+@keyframes blink {50%{opacity:0}}
+@keyframes fade {from{opacity:.30;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:no-preference) {
+.blink {animation:blink 1.3s steps(1,end) infinite}
+.appear {animation:fade .6s ease-out backwards}
+}
+</style>
+<style>
+.small {display:none}
+@media (max-width:182px) {.large {display:none} .small {display:inline}}
+</style>
+<g class="large">
+<rect x="0.5" y="0.5" width="279" height="189" rx="12" fill="#11131b" stroke="#292d41" />
+<rect x="1" y="1" width="278" height="4" rx="2" fill="#fbbf24" stroke="none" />
+<style>@keyframes spin {to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:no-preference) {.orbit {transform-origin:53px 61px;animation:spin 22s linear infinite}}</style>
+<circle cx="53" cy="61" r="36" class="orbit" stroke="#fbbf24" opacity=".45" fill="none" stroke-dasharray="3 5"/>
+<circle cx="53" cy="61" r="30" stroke="#fbbf24" stroke-width="1.6" fill="#fbbf24" stroke-opacity=".65" fill-opacity=".12"/><text class="sans" x="53" y="68" font-size="21" font-weight="800" text-anchor="middle" letter-spacing="0" fill="#fbbf24" >115h</text>
+<text x="101" y="54" font-size="11.5" font-weight="700" text-anchor="start" letter-spacing="1.6" fill="#fbbf24" >TRILHA</text>
+<text class="sans" x="101" y="79" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Front-end</text>
+<text x="22" y="122" font-size="13" font-weight="400" text-anchor="start" letter-spacing="0" fill="#989eb8" >Alura · 13 cursos</text>
+<text class="sans" x="22" y="149" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >JavaScript, acessibilidade</text>
+<text class="sans" x="22" y="170" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >e arquitetura CSS.</text>
+
+</g>
+<g class="small"><rect x="0.5" y="0.5" width="279" height="189" rx="12" fill="#11131b" stroke="#292d41" />
+<rect x="1" y="1" width="278" height="6" rx="2" fill="#fbbf24" stroke="none" />
+<text class="sans" x="140" y="59" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#e6e7ee" >Front-end</text>
+<text class="sans" x="140" y="114" font-size="33" font-weight="800" text-anchor="middle" letter-spacing="0" fill="#fbbf24" >115 h</text>
+<text class="sans" x="140" y="160" font-size="25" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#bfc3d5" >13 cursos</text>
+</g>
+</svg>

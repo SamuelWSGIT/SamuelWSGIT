@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img">
+<title>obrigado pela visita</title>
+<style>
+text {font-family: Cascadia Mono,Consolas,SFMono-Regular,Menlo,monospace}
+.sans {font-family: "Segoe UI",Inter,Roboto,Arial,sans-serif}
+@keyframes blink {50%{opacity:0}}
+@keyframes fade {from{opacity:.30;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:no-preference) {
+.blink {animation:blink 1.3s steps(1,end) infinite}
+.appear {animation:fade .6s ease-out backwards}
+}
+</style>
+<defs><linearGradient id="wave"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<style>@keyframes drift {0%,100%{transform:translateX(-400px)} 50%{transform:translateX(0)}}
+@media (prefers-reduced-motion:no-preference) {.rear {animation:drift 11s infinite ease-in-out} .near {animation:drift 8s -4s infinite ease-in-out reverse}}</style>
+<path class="rear" fill="url(#wave)" opacity=".23" d="M0 74Q150 26 300 74T600 74T900 74T1200 74T1500 74T1800 74V150H0Z"/>
+<path class="near" fill="url(#wave)" opacity=".46" d="M0 98Q175 138 350 98T700 98T1050 98T1400 98T1750 98V150H0Z"/>
+<text x="600" y="31" text-anchor="middle" font-size="17" font-weight="600"><tspan fill="#22b967">✓ </tspan><tspan fill="#878ba4">exit 0 · </tspan><tspan fill="#a78bfa">obrigado pela visita </tspan><tspan class="blink" fill="#22d3ee">▌</tspan></text>
+</svg>

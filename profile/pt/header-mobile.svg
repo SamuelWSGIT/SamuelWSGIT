@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 638" width="680" height="638" role="img">
+<title>Samuel Almeida · Full Stack · Infraestrutura de TI · Brasília, DF</title>
+<style>
+text {font-family: Cascadia Mono,Consolas,SFMono-Regular,Menlo,monospace}
+.sans {font-family: "Segoe UI",Inter,Roboto,Arial,sans-serif}
+@keyframes blink {50%{opacity:0}}
+@keyframes fade {from{opacity:.30;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:no-preference) {
+.blink {animation:blink 1.3s steps(1,end) infinite}
+.appear {animation:fade .6s ease-out backwards}
+}
+</style>
+<defs>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#a78bfa" opacity=".12"/></pattern>
+<radialGradient id="purple" cx="15%" cy="19%" r="57%"><stop stop-color="#7c3aed" stop-opacity=".31"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+<radialGradient id="ice" cx="90%" cy="89%" r="52%"><stop stop-color="#22d3ee" stop-opacity=".17"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<linearGradient id="name"><stop stop-color="#fff"/><stop offset=".54" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<clipPath id="sweep"><rect width="650" height="170"/></clipPath>
+<clipPath id="line"><rect x="92" y="220" width="555" height="40"/></clipPath>
+</defs>
+<style>
+@keyframes open {from {width:0}to {width:650px}}
+@keyframes type {0% {width:0} 9%,21% {width:530px} 25%,100% {width:0}}
+@keyframes show {0%,24.98% {opacity:1}25%,100% {opacity:0}}
+.msg {opacity:0} .first {opacity:1}
+@media (prefers-reduced-motion:no-preference) {
+#sweep rect {animation:open 1.2s cubic-bezier(.2,.7,.2,1) both}
+#line rect {animation:type 16s steps(43,end) infinite}
+.msg {animation:show 16s linear infinite}
+}
+</style>
+<rect x="0" y="0" width="680" height="638" rx="15" fill="#0a0b10" stroke="none" />
+<rect x="0" y="0" width="680" height="638" rx="15" fill="url(#grid)" stroke="none" />
+<rect x="0" y="0" width="680" height="638" rx="15" fill="url(#purple)" stroke="none" />
+<rect x="0" y="0" width="680" height="638" rx="15" fill="url(#ice)" stroke="none" />
+<rect x="0.5" y="0.5" width="679" height="637" rx="15" fill="none" stroke="#292d41" />
+<g transform="translate(-20,-5)"><circle cx="65" cy="48" r="4" fill="#4ade80" class="blink"/><text x="80" y="53" font-size="16" font-weight="400" text-anchor="start" letter-spacing="1.4" fill="#bfc3d5" >~/SamuelWSGIT  ·  Brasília, DF  ·  Brasil</text>
+<g clip-path="url(#sweep)"><text class="sans" x="56" y="149" font-size="78" font-weight="800" text-anchor="start" letter-spacing="-2.7" fill="url(#name)" >Samuel Almeida</text>
+</g><rect x="62" y="169" width="121" height="4" rx="2" fill="#a78bfa" stroke="none" />
+<rect x="190" y="169" width="38" height="4" rx="2" fill="#22d3ee" stroke="none" />
+<text x="62" y="206" font-size="14.5" font-weight="700" text-anchor="start" letter-spacing="1.5" fill="#a78bfa" >DESENVOLVIMENTO FULL STACK   /   INFRAESTRUTURA DE TI</text>
+<text x="63" y="252" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0" fill="#4ade80" >›</text>
+<g clip-path="url(#line)"><g class="msg first" style="animation-delay:-16s"><text x="94" y="250" font-size="19.5" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >criando interfaces com React e TypeScript</text>
+</g><g class="msg " style="animation-delay:-12s"><text x="94" y="250" font-size="19.5" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >conectando APIs Java ao PostgreSQL</text>
+</g><g class="msg " style="animation-delay:-8s"><text x="94" y="250" font-size="19.5" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >estudando análise de incidentes em SOC</text>
+</g><g class="msg " style="animation-delay:-4s"><text x="94" y="250" font-size="19.5" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >desenvolvendo o NEON//FOCUS</text>
+</g></g><text x="64" y="294" font-size="14" font-weight="600" text-anchor="start" letter-spacing="2.4" fill="#989eb8" >WEB  ·  APIs  ·  SUPORTE  ·  CIBERSEGURANÇA</text>
+</g><g transform="translate(42,329) scale(1.245)"><rect x="0" y="0" width="478" height="230" rx="13" fill="#11131b" stroke="#292d41" />
+<rect x="1" y="1" width="476" height="32" rx="12" fill="#181b29" stroke="none" />
+<rect x="1" y="20" width="476" height="13" rx="0" fill="#181b29" stroke="none" />
+<circle cx="21" cy="17" r="5.4" fill="#ff5f57"/><circle cx="39" cy="17" r="5.4" fill="#febc2e"/><circle cx="57" cy="17" r="5.4" fill="#28c840"/><text x="239" y="22" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#989eb8" >samuel.ts</text>
+<text x="31" y="61" font-size="14" font-weight="400" text-anchor="end" letter-spacing="0" fill="#787f9c" >1</text>
+<g class="appear" style="animation-delay:0.28s"><text xml:space="preserve" x="50" y="61" font-size="15.5"><tspan fill="#f472b6">const </tspan><tspan fill="#e6e7ee">samuel</tspan><tspan fill="#989eb8"> = {</tspan></text></g>
+<text x="31" y="85" font-size="14" font-weight="400" text-anchor="end" letter-spacing="0" fill="#787f9c" >2</text>
+<g class="appear" style="animation-delay:0.43s"><text xml:space="preserve" x="50" y="85" font-size="15.5"><tspan fill="#22d3ee">  cidade</tspan><tspan fill="#bfc3d5">: </tspan><tspan fill="#4ade80">&quot;Brasília, DF&quot;</tspan><tspan fill="#bfc3d5">,</tspan></text></g>
+<text x="31" y="109" font-size="14" font-weight="400" text-anchor="end" letter-spacing="0" fill="#787f9c" >3</text>
+<g class="appear" style="animation-delay:0.58s"><text xml:space="preserve" x="50" y="109" font-size="15.5"><tspan fill="#22d3ee">  frontEnd</tspan><tspan fill="#bfc3d5">: </tspan><tspan fill="#4ade80">[&quot;React&quot;, &quot;TypeScript&quot;]</tspan><tspan fill="#bfc3d5">,</tspan></text></g>
+<text x="31" y="133" font-size="14" font-weight="400" text-anchor="end" letter-spacing="0" fill="#787f9c" >4</text>
+<g class="appear" style="animation-delay:0.73s"><text xml:space="preserve" x="50" y="133" font-size="15.5"><tspan fill="#22d3ee">  backEnd</tspan><tspan fill="#bfc3d5">: </tspan><tspan fill="#4ade80">[&quot;Java&quot;, &quot;Spring Boot&quot;]</tspan><tspan fill="#bfc3d5">,</tspan></text></g>
+<text x="31" y="157" font-size="14" font-weight="400" text-anchor="end" letter-spacing="0" fill="#787f9c" >5</text>
+<g class="appear" style="animation-delay:0.88s"><text xml:space="preserve" x="50" y="157" font-size="15.5"><tspan fill="#22d3ee">  experiencia</tspan><tspan fill="#bfc3d5">: </tspan><tspan fill="#4ade80">&quot;Infraestrutura de TI&quot;</tspan><tspan fill="#bfc3d5">,</tspan></text></g>
+<text x="31" y="181" font-size="14" font-weight="400" text-anchor="end" letter-spacing="0" fill="#787f9c" >6</text>
+<g class="appear" style="animation-delay:1.03s"><text xml:space="preserve" x="50" y="181" font-size="15.5"><tspan fill="#22d3ee">  estudando</tspan><tspan fill="#bfc3d5">: </tspan><tspan fill="#4ade80">&quot;Blue Team / SOC&quot;</tspan></text></g>
+<text x="31" y="205" font-size="14" font-weight="400" text-anchor="end" letter-spacing="0" fill="#787f9c" >7</text>
+<g class="appear" style="animation-delay:1.18s"><text xml:space="preserve" x="50" y="205" font-size="15.5"><tspan fill="#bfc3d5">}</tspan></text></g>
+<rect x="65" y="188" width="9" height="17" rx="1" fill="#a78bfa" stroke="none" class="blink"/>
+</g>
+</svg>

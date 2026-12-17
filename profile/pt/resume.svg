@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 30" width="162" height="30" role="img">
+<title>CURRÍCULO DEV</title>
+<style>
+text {font-family: Cascadia Mono,Consolas,SFMono-Regular,Menlo,monospace}
+.sans {font-family: "Segoe UI",Inter,Roboto,Arial,sans-serif}
+@keyframes blink {50%{opacity:0}}
+@keyframes fade {from{opacity:.30;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:no-preference) {
+.blink {animation:blink 1.3s steps(1,end) infinite}
+.appear {animation:fade .6s ease-out backwards}
+}
+</style>
+<rect x="0" y="0" width="162" height="30" rx="2" fill="#a78bfa" stroke="none" />
+<g transform="translate(11,7)" fill="none" stroke="#0a0b10" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1v9m-4-4 4 4 4-4M1 10v4h14v-4"/></g><text class="sans" x="36" y="20" font-size="12" font-weight="700" text-anchor="start" letter-spacing="1" fill="#0a0b10" >CURRÍCULO DEV</text>
+
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" width="880" height="330" role="img">
+<title>Na sede do Banco do Brasil, ajudei equipes a resolver problemas de acesso, conexão e videoconferência. Hoje também desenvolvo aplicações web e estudo como identificar e investigar incidentes de segurança.</title>
+<style>
+text {font-family: Cascadia Mono,Consolas,SFMono-Regular,Menlo,monospace}
+.sans {font-family: "Segoe UI",Inter,Roboto,Arial,sans-serif}
+@keyframes blink {50%{opacity:0}}
+@keyframes fade {from{opacity:.30;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:no-preference) {
+.blink {animation:blink 1.3s steps(1,end) infinite}
+.appear {animation:fade .6s ease-out backwards}
+}
+</style>
+<style>
+.small {display:none}
+@media (max-width:555px) {.large {display:none} .small {display:inline}}
+</style>
+<g class="large">
+<rect x="0.5" y="0.5" width="879" height="329" rx="12" fill="#11131b" stroke="#292d41" />
+<path d="M10 24V10H24 M856 10H870V24 M10 306V320H24 M856 320H870V306" fill="none" stroke="#363b54" stroke-width="1.5"/><text class="sans" x="40" y="52" font-size="18.5" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Na sede do Banco do Brasil, ajudei equipes a resolver problemas de acesso,</text>
+<text class="sans" x="40" y="80" font-size="18.5" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >conexão e videoconferência. Hoje também desenvolvo aplicações web e estudo</text>
+<text class="sans" x="40" y="108" font-size="18.5" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >como identificar e investigar incidentes de segurança.</text>
+<rect x="40" y="133" width="800" height="1" rx="0" fill="#292d41" stroke="none" />
+<rect x="40" y="132" width="56" height="4" rx="2" fill="#a78bfa" stroke="none" />
+<g class="appear" style="animation-delay:0.0s"><rect x="42" y="163" width="8" height="8" rx="1" fill="#22d3ee" stroke="none" transform="rotate(45 46 167)"/>
+<text x="65" y="172" font-size="12.5" font-weight="700" text-anchor="start" letter-spacing="1.5" fill="#22d3ee" >EXPERIÊNCIA</text>
+<text class="sans" x="222" y="172" font-size="15.7" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Analista de Infraestrutura Júnior · suporte ao Banco do Brasil · 2025–2026</text>
+</g><g class="appear" style="animation-delay:0.1s"><rect x="42" y="195" width="8" height="8" rx="1" fill="#a78bfa" stroke="none" transform="rotate(45 46 199)"/>
+<text x="65" y="204" font-size="12.5" font-weight="700" text-anchor="start" letter-spacing="1.5" fill="#a78bfa" >FORMAÇÃO</text>
+<text class="sans" x="222" y="204" font-size="15.7" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Carreira Dev Full Stack concluída na Alura</text>
+</g><g class="appear" style="animation-delay:0.2s"><rect x="42" y="227" width="8" height="8" rx="1" fill="#4ade80" stroke="none" transform="rotate(45 46 231)"/>
+<text x="65" y="236" font-size="12.5" font-weight="700" text-anchor="start" letter-spacing="1.5" fill="#4ade80" >PROJETOS</text>
+<text class="sans" x="222" y="236" font-size="15.7" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >GamerFlow · NEON//FOCUS · Hermex</text>
+</g><g class="appear" style="animation-delay:0.3s"><rect x="42" y="259" width="8" height="8" rx="1" fill="#f472b6" stroke="none" transform="rotate(45 46 263)"/>
+<text x="65" y="268" font-size="12.5" font-weight="700" text-anchor="start" letter-spacing="1.5" fill="#f472b6" >ESTUDANDO</text>
+<text class="sans" x="222" y="268" font-size="15.7" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Analista de SOC na Alura · Blue Team</text>
+</g><g class="appear" style="animation-delay:0.4s"><rect x="42" y="291" width="8" height="8" rx="1" fill="#fb923c" stroke="none" transform="rotate(45 46 295)"/>
+<text x="65" y="300" font-size="12.5" font-weight="700" text-anchor="start" letter-spacing="1.5" fill="#fb923c" >INTERESSES</text>
+<text class="sans" x="222" y="300" font-size="15.7" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Acessibilidade web, jogos e segurança da informação</text>
+</g>
+</g>
+<g class="small"><rect x="0.5" y="0.5" width="879" height="329" rx="12" fill="#11131b" stroke="#292d41" />
+<text class="sans" x="38" y="60" font-size="30" font-weight="600" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Desenvolvo aplicações web com React e TypeScript.</text>
+<text class="sans" x="38" y="104" font-size="30" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Trabalhei com suporte de TI no Banco do Brasil</text>
+<text class="sans" x="38" y="148" font-size="30" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >e hoje estudo como investigar incidentes em SOC.</text>
+<rect x="38" y="177" width="802" height="1" rx="0" fill="#292d41" stroke="none" />
+<rect x="38" y="176" width="80" height="4" rx="1" fill="#a78bfa" stroke="none" />
+<text x="38" y="232" font-size="21" font-weight="700" text-anchor="start" letter-spacing="1.6" fill="#a78bfa" >FORMAÇÃO</text>
+<text class="sans" x="238" y="233" font-size="27" font-weight="600" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Dev Full Stack · Alura</text>
+<text x="38" y="286" font-size="21" font-weight="700" text-anchor="start" letter-spacing="1.6" fill="#22d3ee" >ESTUDANDO</text>
+<text class="sans" x="238" y="287" font-size="27" font-weight="600" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Analista de SOC · Alura</text>
+</g>
+</svg>

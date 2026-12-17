@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 50" width="880" height="50" role="img">
+<title>06 / Activity</title>
+<style>
+text {font-family: Cascadia Mono,Consolas,SFMono-Regular,Menlo,monospace}
+.sans {font-family: "Segoe UI",Inter,Roboto,Arial,sans-serif}
+@keyframes blink {50%{opacity:0}}
+@keyframes fade {from{opacity:.30;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:no-preference) {
+.blink {animation:blink 1.3s steps(1,end) infinite}
+.appear {animation:fade .6s ease-out backwards}
+}
+</style>
+<style>
+.small {display:none}
+@media (max-width:555px) {.large {display:none} .small {display:inline}}
+</style>
+<g class="large">
+<rect x="0.5" y="0.5" width="879" height="49" rx="12" fill="#11131b" stroke="#292d41" />
+<rect x="0" y="12" width="4" height="26" rx="2" fill="#a78bfa" stroke="none" />
+<text x="22" y="31" font-size="14" font-weight="700" text-anchor="start" letter-spacing="0" fill="#a78bfa" >06</text>
+<text x="54" y="31" font-size="15.5"><tspan fill="#4ade80">samuel@github</tspan><tspan fill="#989eb8">:</tspan><tspan fill="#22d3ee">~</tspan><tspan fill="#989eb8">$ </tspan><tspan fill="#e6e7ee" font-weight="700">git log --stat --all</tspan><tspan fill="#a78bfa" class="blink"> ▌</tspan></text><text x="856" y="30" font-size="12" font-weight="600" text-anchor="end" letter-spacing="2" fill="#989eb8" >ACTIVITY</text>
+
+</g>
+<g class="small"><rect x="0.5" y="0.5" width="879" height="49" rx="12" fill="#11131b" stroke="#292d41" />
+<rect x="0" y="9" width="5" height="32" rx="2" fill="#a78bfa" stroke="none" />
+<text x="22" y="34" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0" fill="#a78bfa" >06</text>
+<text x="82" y="34" font-size="24" font-weight="600" text-anchor="start" letter-spacing="0" fill="#4ade80" >samuel@github:~$</text>
+<text x="848" y="34" font-size="23" font-weight="700" text-anchor="end" letter-spacing="1" fill="#e6e7ee" >ACTIVITY</text>
+</g>
+</svg>

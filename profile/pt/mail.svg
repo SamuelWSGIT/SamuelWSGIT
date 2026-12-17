@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 30" width="104" height="30" role="img">
+<title>E-MAIL</title>
+<style>
+text {font-family: Cascadia Mono,Consolas,SFMono-Regular,Menlo,monospace}
+.sans {font-family: "Segoe UI",Inter,Roboto,Arial,sans-serif}
+@keyframes blink {50%{opacity:0}}
+@keyframes fade {from{opacity:.30;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion:no-preference) {
+.blink {animation:blink 1.3s steps(1,end) infinite}
+.appear {animation:fade .6s ease-out backwards}
+}
+</style>
+<rect x="0" y="0" width="104" height="30" rx="2" fill="#11131b" stroke="none" />
+<g transform="translate(11,7)" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="2.5" width="14" height="11" rx="2"/><path d="m2 4 6 5 6-5"/></g><text class="sans" x="36" y="20" font-size="12" font-weight="700" text-anchor="start" letter-spacing="1" fill="#e6e7ee" >E-MAIL</text>
+
+</svg>
