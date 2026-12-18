@@ -1,37 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190" width="280" height="190" role="img">
-<title>Full Stack · Alura · concluída · Interfaces em React e APIs com Java e Spring Boot.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="148" viewBox="0 0 430 148" role="img">
+<title>Dev Full Stack com IA · Alura · 17 cursos · 216 h · dez 2026</title>
 <style>
-text {font-family: Cascadia Mono,Consolas,SFMono-Regular,Menlo,monospace}
-.sans {font-family: "Segoe UI",Inter,Roboto,Arial,sans-serif}
-@keyframes blink {50%{opacity:0}}
-@keyframes fade {from{opacity:.30;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
-@media (prefers-reduced-motion:no-preference) {
-.blink {animation:blink 1.3s steps(1,end) infinite}
-.appear {animation:fade .6s ease-out backwards}
-}
-</style>
-<style>
+text {font-family:Consolas,Menlo,monospace;fill:#e6e7ee}
+.name {font-family:"Segoe UI",Roboto,Arial,sans-serif;font-weight:700}
+.accent {fill:#b49afa;font-weight:bold}
+.muted {fill:#bfc3d5}
 .small {display:none}
-@media (max-width:182px) {.large {display:none} .small {display:inline}}
+@media (max-width:280px) {.large {display:none} .small {display:inline}}
 </style>
+<defs><linearGradient id="tint" x1="0" y1="0" x2="1" y2=".7">
+<stop stop-color="#b49afa" stop-opacity=".12"/><stop offset="1" stop-color="#b49afa" stop-opacity="0"/>
+</linearGradient></defs>
+<rect x=".5" y=".5" width="429" height="147" rx="12" fill="#11131b" stroke="#292d41"/>
+<rect x="1" y="1" width="428" height="146" rx="11" fill="url(#tint)"/>
 <g class="large">
-<rect x="0.5" y="0.5" width="279" height="189" rx="12" fill="#11131b" stroke="#292d41" />
-<rect x="1" y="1" width="278" height="4" rx="2" fill="#a78bfa" stroke="none" />
-<style>@keyframes spin {to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:no-preference) {.orbit {transform-origin:53px 61px;animation:spin 22s linear infinite}}</style>
-<circle cx="53" cy="61" r="36" class="orbit" stroke="#a78bfa" opacity=".45" fill="none" stroke-dasharray="3 5"/>
-<circle cx="53" cy="61" r="30" stroke="#a78bfa" stroke-width="1.6" fill="#a78bfa" stroke-opacity=".65" fill-opacity=".12"/><text class="sans" x="53" y="68" font-size="19" font-weight="800" text-anchor="middle" letter-spacing="0" fill="#a78bfa" >&lt;/&gt;</text>
-<text x="101" y="54" font-size="11.5" font-weight="700" text-anchor="start" letter-spacing="1.6" fill="#a78bfa" >CARREIRA</text>
-<text class="sans" x="101" y="79" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Full Stack</text>
-<text x="22" y="122" font-size="13" font-weight="400" text-anchor="start" letter-spacing="0" fill="#989eb8" >Alura · concluída</text>
-<text class="sans" x="22" y="149" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Interfaces em React e APIs</text>
-<text class="sans" x="22" y="170" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >com Java e Spring Boot.</text>
-
+<text x="24" y="30" class="accent" font-size="12" letter-spacing="1.65">CARREIRA · ALURA</text>
+<text x="405" y="30" text-anchor="end" font-size="13" class="muted">dez 2026</text>
+<text x="23" y="66" font-size="25" class="name">Dev Full Stack com IA</text>
+<path d="M24 85H406" stroke="#373b50"/>
+<g fill="none" stroke="#b49afa" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M25 106q5-2 9 1 4-3 9-1v13q-5-2-9 1-4-3-9-1Zm9 1v13"/>
+<circle cx="181" cy="112" r="8.5"/><path d="M181 107v5l4 2"/>
 </g>
-<g class="small"><rect x="0.5" y="0.5" width="279" height="189" rx="12" fill="#11131b" stroke="#292d41" />
-<rect x="1" y="1" width="278" height="6" rx="2" fill="#a78bfa" stroke="none" />
-<text class="sans" x="140" y="59" font-size="32" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#e6e7ee" >Full Stack</text>
-<text class="sans" x="140" y="114" font-size="33" font-weight="800" text-anchor="middle" letter-spacing="0" fill="#a78bfa" >Concluída</text>
-<text class="sans" x="140" y="160" font-size="25" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#bfc3d5" >Alura</text>
+<text x="53" y="118" font-size="17" font-weight="bold">17 cursos</text>
+<text x="199" y="118" font-size="17" font-weight="bold">216 h</text>
+<text x="384" y="117" class="accent" text-anchor="end" font-size="13">Certificado</text>
+<path transform="translate(391 104) scale(1)" d="M3 13 13 3M4 3h9v9" stroke="#b49afa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<g class="small">
+<text x="24" y="38" class="accent" font-size="23">CARREIRA</text>
+<path transform="translate(370 10) scale(2)" d="M3 13 13 3M4 3h9v9" stroke="#b49afa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="23" y="84" class="name" font-size="33">Dev Full Stack com IA</text>
+<text x="24" y="126" font-size="27">17 cursos · 216 h</text>
 </g>
 </svg>
