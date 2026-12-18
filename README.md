@@ -23,7 +23,7 @@
 ## <img src="profile/pt/section-2.svg" width="100%" alt="02 / Formação" />
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/SamuelWSGIT/Portfolio/main/public/curriculos/Samuel-Almeida-Full-Stack.pdf"><img src="profile/pt/award-0.svg" width="32%" alt="Currículo Full Stack · Full Stack · Alura · concluída · Interfaces em React e APIs com Java e Spring Boot." /></a>
+  <a href="https://cursos.alura.com.br/career/path/certificate/1a9e12fb-4f38-48d0-a7e1-be7390f47fb4"><img src="profile/pt/award-0.svg" width="32%" alt="Certificado · Full Stack · Alura · concluída · Interfaces em React e APIs com Java e Spring Boot, LLMs, Engineering, MCPs." /></a>
   <a href="https://cursos.alura.com.br/degree/certificate/ef2383a9-9e43-4429-ae46-e142c15f9063"><img src="profile/pt/award-1.svg" width="32%" alt="Certificado · Front-end · Alura · 13 cursos · JavaScript, acessibilidade e arquitetura CSS." /></a>
   <a href="https://cursos.alura.com.br/degree/certificate/32afae69-038c-4d70-b95b-daa3b758d925"><img src="profile/pt/award-2.svg" width="32%" alt="Certificado · HTML &amp; CSS · Alura · 4 cursos · Formulários, SEO e layouts para diferentes telas." /></a>
 </p>
