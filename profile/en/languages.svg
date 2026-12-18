@@ -3,29 +3,29 @@
 <style>text{font-family:Consolas,Menlo,monospace}</style>
 <rect x="0.5" y="0.5" width="879" height="150" rx="12" fill="#11131b" stroke="#292d41"/>
 <text x="30" y="33" fill="#a78bfa" font-size="14" font-weight="700" letter-spacing="1.4" text-anchor="start">PRIMARY LANGUAGE BY PROJECT</text>
-<text x="850" y="33" fill="#a2a9c3" font-size="12" font-weight="500" letter-spacing="0" text-anchor="end">26 classified repositories · no forks</text>
-<rect x="30" y="56" width="313.385" height="15" rx="4" fill="#a78bfa" stroke="none"/>
+<text x="850" y="33" fill="#a2a9c3" font-size="12" font-weight="500" letter-spacing="0" text-anchor="end">27 classified repositories · no forks</text>
+<rect x="30" y="56" width="301.704" height="15" rx="4" fill="#a78bfa" stroke="none"/>
 <rect x="30" y="95" width="10" height="10" rx="5" fill="#a78bfa" stroke="none"/>
 <text x="47" y="105" fill="#e6e7ee" font-size="14" font-weight="700" letter-spacing="0" text-anchor="start">HTML</text>
-<text x="47" y="128" fill="#a2a9c3" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start">38.5%</text>
-<rect x="345.385" y="56" width="155.692" height="15" rx="4" fill="#22d3ee" stroke="none"/>
+<text x="47" y="128" fill="#a2a9c3" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start">37.0%</text>
+<rect x="333.704" y="56" width="149.852" height="15" rx="4" fill="#22d3ee" stroke="none"/>
 <rect x="166.667" y="95" width="10" height="10" rx="5" fill="#22d3ee" stroke="none"/>
 <text x="183.667" y="105" fill="#e6e7ee" font-size="14" font-weight="700" letter-spacing="0" text-anchor="start">CSS</text>
-<text x="183.667" y="128" fill="#a2a9c3" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start">19.2%</text>
-<rect x="503.077" y="56" width="155.692" height="15" rx="4" fill="#4ade80" stroke="none"/>
+<text x="183.667" y="128" fill="#a2a9c3" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start">18.5%</text>
+<rect x="485.556" y="56" width="149.852" height="15" rx="4" fill="#4ade80" stroke="none"/>
 <rect x="303.333" y="95" width="10" height="10" rx="5" fill="#4ade80" stroke="none"/>
 <text x="320.333" y="105" fill="#e6e7ee" font-size="14" font-weight="700" letter-spacing="0" text-anchor="start">JavaScript</text>
-<text x="320.333" y="128" fill="#a2a9c3" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start">19.2%</text>
-<rect x="660.769" y="56" width="124.154" height="15" rx="4" fill="#f472b6" stroke="none"/>
+<text x="320.333" y="128" fill="#a2a9c3" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start">18.5%</text>
+<rect x="637.407" y="56" width="119.481" height="15" rx="4" fill="#f472b6" stroke="none"/>
 <rect x="440" y="95" width="10" height="10" rx="5" fill="#f472b6" stroke="none"/>
 <text x="457" y="105" fill="#e6e7ee" font-size="14" font-weight="700" letter-spacing="0" text-anchor="start">TypeScript</text>
-<text x="457" y="128" fill="#a2a9c3" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start">15.4%</text>
-<rect x="786.923" y="56" width="29.5385" height="15" rx="4" fill="#fbbf24" stroke="none"/>
+<text x="457" y="128" fill="#a2a9c3" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start">14.8%</text>
+<rect x="758.889" y="56" width="28.3704" height="15" rx="4" fill="#fbbf24" stroke="none"/>
 <rect x="576.667" y="95" width="10" height="10" rx="5" fill="#fbbf24" stroke="none"/>
-<text x="593.667" y="105" fill="#e6e7ee" font-size="14" font-weight="700" letter-spacing="0" text-anchor="start">SCSS</text>
-<text x="593.667" y="128" fill="#a2a9c3" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start">3.8%</text>
-<rect x="818.462" y="56" width="29.5385" height="15" rx="4" fill="#8999ff" stroke="none"/>
+<text x="593.667" y="105" fill="#e6e7ee" font-size="14" font-weight="700" letter-spacing="0" text-anchor="start">Java</text>
+<text x="593.667" y="128" fill="#a2a9c3" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start">3.7%</text>
+<rect x="789.259" y="56" width="58.7407" height="15" rx="4" fill="#8999ff" stroke="none"/>
 <rect x="713.333" y="95" width="10" height="10" rx="5" fill="#8999ff" stroke="none"/>
-<text x="730.333" y="105" fill="#e6e7ee" font-size="14" font-weight="700" letter-spacing="0" text-anchor="start">Java</text>
-<text x="730.333" y="128" fill="#a2a9c3" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start">3.8%</text>
+<text x="730.333" y="105" fill="#e6e7ee" font-size="14" font-weight="700" letter-spacing="0" text-anchor="start">Other</text>
+<text x="730.333" y="128" fill="#a2a9c3" font-size="14" font-weight="500" letter-spacing="0" text-anchor="start">7.4%</text>
 </svg>
