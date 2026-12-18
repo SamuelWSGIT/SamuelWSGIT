@@ -26,7 +26,7 @@ text {font-family: Cascadia Mono,Consolas,SFMono-Regular,Menlo,monospace}
 <text class="sans" x="222" y="172" font-size="15.7" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Junior IT Infrastructure Analyst · supporting Banco do Brasil · 2025–2026</text>
 </g><g class="appear" style="animation-delay:0.1s"><rect x="42" y="195" width="8" height="8" rx="1" fill="#a78bfa" stroke="none" transform="rotate(45 46 199)"/>
 <text x="65" y="204" font-size="12.5" font-weight="700" text-anchor="start" letter-spacing="1.5" fill="#a78bfa" >TRAINING</text>
-<text class="sans" x="222" y="204" font-size="15.7" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Completed the Full Stack Developer program at Alura</text>
+<text class="sans" x="222" y="204" font-size="15.7" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Completed the Full Stack with AI program at Alura</text>
 </g><g class="appear" style="animation-delay:0.2s"><rect x="42" y="227" width="8" height="8" rx="1" fill="#4ade80" stroke="none" transform="rotate(45 46 231)"/>
 <text x="65" y="236" font-size="12.5" font-weight="700" text-anchor="start" letter-spacing="1.5" fill="#4ade80" >PROJECTS</text>
 <text class="sans" x="222" y="236" font-size="15.7" font-weight="400" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >GamerFlow · NEON//FOCUS · Hermex</text>
@@ -45,7 +45,7 @@ text {font-family: Cascadia Mono,Consolas,SFMono-Regular,Menlo,monospace}
 <rect x="38" y="177" width="802" height="1" rx="0" fill="#292d41" stroke="none" />
 <rect x="38" y="176" width="80" height="4" rx="1" fill="#a78bfa" stroke="none" />
 <text x="38" y="232" font-size="21" font-weight="700" text-anchor="start" letter-spacing="1.6" fill="#a78bfa" >TRAINING</text>
-<text class="sans" x="238" y="233" font-size="27" font-weight="600" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Full Stack Developer · Alura</text>
+<text class="sans" x="238" y="233" font-size="27" font-weight="600" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >Full Stack with AI · Alura</text>
 <text x="38" y="286" font-size="21" font-weight="700" text-anchor="start" letter-spacing="1.6" fill="#22d3ee" >LEARNING</text>
 <text class="sans" x="238" y="287" font-size="27" font-weight="600" text-anchor="start" letter-spacing="0" fill="#e6e7ee" >SOC Analyst · Alura</text>
 </g>

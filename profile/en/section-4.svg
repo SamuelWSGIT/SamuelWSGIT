@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 50" width="880" height="50" role="img">
-<title>04 / Experience &amp; studies</title>
+<title>04 / My journey</title>
 <style>
 text {font-family: Cascadia Mono,Consolas,SFMono-Regular,Menlo,monospace}
 .sans {font-family: "Segoe UI",Inter,Roboto,Arial,sans-serif}
@@ -18,13 +18,13 @@ text {font-family: Cascadia Mono,Consolas,SFMono-Regular,Menlo,monospace}
 <rect x="0.5" y="0.5" width="879" height="49" rx="12" fill="#11131b" stroke="#292d41" />
 <rect x="0" y="12" width="4" height="26" rx="2" fill="#a78bfa" stroke="none" />
 <text x="22" y="31" font-size="14" font-weight="700" text-anchor="start" letter-spacing="0" fill="#a78bfa" >04</text>
-<text x="54" y="31" font-size="15.5"><tspan fill="#4ade80">samuel@github</tspan><tspan fill="#989eb8">:</tspan><tspan fill="#22d3ee">~</tspan><tspan fill="#989eb8">$ </tspan><tspan fill="#e6e7ee" font-weight="700">cat journey.md</tspan><tspan fill="#a78bfa" class="blink"> ▌</tspan></text><text x="856" y="30" font-size="12" font-weight="600" text-anchor="end" letter-spacing="2" fill="#989eb8" >EXPERIENCE &amp; STUDIES</text>
+<text x="54" y="31" font-size="15.5"><tspan fill="#4ade80">samuel@github</tspan><tspan fill="#989eb8">:</tspan><tspan fill="#22d3ee">~</tspan><tspan fill="#989eb8">$ </tspan><tspan fill="#e6e7ee" font-weight="700">cat journey.md</tspan><tspan fill="#a78bfa" class="blink"> ▌</tspan></text><text x="856" y="30" font-size="12" font-weight="600" text-anchor="end" letter-spacing="2" fill="#989eb8" >MY JOURNEY</text>
 
 </g>
 <g class="small"><rect x="0.5" y="0.5" width="879" height="49" rx="12" fill="#11131b" stroke="#292d41" />
 <rect x="0" y="9" width="5" height="32" rx="2" fill="#a78bfa" stroke="none" />
 <text x="22" y="34" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0" fill="#a78bfa" >04</text>
 <text x="82" y="34" font-size="24" font-weight="600" text-anchor="start" letter-spacing="0" fill="#4ade80" >samuel@github:~$</text>
-<text x="848" y="34" font-size="23" font-weight="700" text-anchor="end" letter-spacing="1" fill="#e6e7ee" >EXPERIENCE &amp;AMP; STUDIES</text>
+<text x="848" y="34" font-size="23" font-weight="700" text-anchor="end" letter-spacing="1" fill="#e6e7ee" >MY JOURNEY</text>
 </g>
 </svg>
