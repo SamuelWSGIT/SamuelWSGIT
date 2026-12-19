@@ -3,8 +3,7 @@
 <style>text{font-family:Consolas,Menlo,monospace}</style>
 <rect x="0.5" y="0.5" width="879" height="206" rx="12" fill="#11131b" stroke="#292d41"/>
 <text x="30" y="32" fill="#a78bfa" font-size="14" font-weight="700" letter-spacing="1.6" text-anchor="start">CONTRIBUIÇÕES</text>
-<text x="850" y="32" fill="#a2a9c3" font-size="13" font-weight="500" letter-spacing="0" text-anchor="end">220 · últimos 365 dias · 18/12/2026</text>
-<rect x="68" y="140" width="12" height="11.8" rx="2.5" fill="#22273a" stroke="none"/>
+<text x="850" y="32" fill="#a2a9c3" font-size="13" font-weight="500" letter-spacing="0" text-anchor="end">224 · últimos 365 dias · 19/12/2026</text>
 <rect x="68" y="154" width="12" height="11.8" rx="2.5" fill="#22273a" stroke="none"/>
 <rect x="82.8" y="70" width="12" height="11.8" rx="2.5" fill="#22273a" stroke="none"/>
 <rect x="82.8" y="84" width="12" height="11.8" rx="2.5" fill="#22273a" stroke="none"/>
@@ -380,7 +379,8 @@
 <rect x="837.6" y="98" width="12" height="11.8" rx="2.5" fill="#22273a" stroke="none"/>
 <rect x="837.6" y="112" width="12" height="11.8" rx="2.5" fill="#22273a" stroke="none"/>
 <rect x="837.6" y="126" width="12" height="11.8" rx="2.5" fill="#8761de" stroke="none"/>
-<rect x="837.6" y="140" width="12" height="11.8" rx="2.5" fill="#524587" stroke="none"/>
+<rect x="837.6" y="140" width="12" height="11.8" rx="2.5" fill="#8761de" stroke="none"/>
+<rect x="837.6" y="154" width="12" height="11.8" rx="2.5" fill="#22273a" stroke="none"/>
 <text x="53" y="94" fill="#a2a9c3" font-size="12" font-weight="500" letter-spacing="0" text-anchor="end">seg</text>
 <text x="53" y="122" fill="#a2a9c3" font-size="12" font-weight="500" letter-spacing="0" text-anchor="end">qua</text>
 <text x="53" y="150" fill="#a2a9c3" font-size="12" font-weight="500" letter-spacing="0" text-anchor="end">sex</text>
