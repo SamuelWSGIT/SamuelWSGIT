@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="164" viewBox="0 0 880 164" role="img">
-<title>35 REPOSITÓRIOS · 5 ESTRELAS · 224 CONTRIBUIÇÕES · 33 DIAS ATIVOS</title>
+<title>36 REPOSITÓRIOS · 5 ESTRELAS · 229 CONTRIBUIÇÕES · 34 DIAS ATIVOS</title>
 <style>text{font-family:Consolas,Menlo,monospace}</style>
 <rect x="0.5" y="0.5" width="879" height="163" rx="12" fill="#11131b" stroke="#292d41"/>
 <rect x="91" y="22" width="38" height="3" rx="3" fill="#a78bfa" stroke="none"/>
-<text x="110" y="79" fill="#a78bfa" font-size="44" font-weight="700" letter-spacing="0" text-anchor="middle">35</text>
+<text x="110" y="79" fill="#a78bfa" font-size="44" font-weight="700" letter-spacing="0" text-anchor="middle">36</text>
 <text x="110" y="108" fill="#e6e7ee" font-size="13" font-weight="700" letter-spacing="1.5" text-anchor="middle">REPOSITÓRIOS</text>
 <text x="110" y="135" fill="#a2a9c3" font-size="13" font-weight="500" letter-spacing="0" text-anchor="middle">públicos</text>
 <rect x="220" y="30" width="1" height="110" rx="3" fill="#292d41" stroke="none"/>
@@ -13,12 +13,12 @@
 <text x="330" y="135" fill="#a2a9c3" font-size="13" font-weight="500" letter-spacing="0" text-anchor="middle">sem forks</text>
 <rect x="440" y="30" width="1" height="110" rx="3" fill="#292d41" stroke="none"/>
 <rect x="531" y="22" width="38" height="3" rx="3" fill="#4ade80" stroke="none"/>
-<text x="550" y="79" fill="#4ade80" font-size="44" font-weight="700" letter-spacing="0" text-anchor="middle">224</text>
+<text x="550" y="79" fill="#4ade80" font-size="44" font-weight="700" letter-spacing="0" text-anchor="middle">229</text>
 <text x="550" y="108" fill="#e6e7ee" font-size="13" font-weight="700" letter-spacing="1.5" text-anchor="middle">CONTRIBUIÇÕES</text>
 <text x="550" y="135" fill="#a2a9c3" font-size="13" font-weight="500" letter-spacing="0" text-anchor="middle">últimos 365 dias</text>
 <rect x="660" y="30" width="1" height="110" rx="3" fill="#292d41" stroke="none"/>
 <rect x="751" y="22" width="38" height="3" rx="3" fill="#f472b6" stroke="none"/>
-<text x="770" y="79" fill="#f472b6" font-size="44" font-weight="700" letter-spacing="0" text-anchor="middle">33</text>
+<text x="770" y="79" fill="#f472b6" font-size="44" font-weight="700" letter-spacing="0" text-anchor="middle">34</text>
 <text x="770" y="108" fill="#e6e7ee" font-size="13" font-weight="700" letter-spacing="1.5" text-anchor="middle">DIAS ATIVOS</text>
 <text x="770" y="135" fill="#a2a9c3" font-size="13" font-weight="500" letter-spacing="0" text-anchor="middle">últimos 365 dias</text>
 </svg>
