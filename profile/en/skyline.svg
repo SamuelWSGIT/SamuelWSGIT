@@ -3,8 +3,7 @@
 <style>text{font-family:Consolas,Menlo,monospace}</style>
 <rect x="0.5" y="0.5" width="879" height="374" rx="12" fill="#11131b" stroke="#292d41"/>
 <text x="30" y="32" fill="#a78bfa" font-size="14" font-weight="700" letter-spacing="1.6" text-anchor="start">CONTRIBUTIONS · 3D</text>
-<text x="850" y="32" fill="#a2a9c3" font-size="13" font-weight="500" letter-spacing="0" text-anchor="end">229 · last 365 days · 2026-12-22</text>
-<g transform="translate(74.60 202.00)" fill="#22273a"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v2.00l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v2.00l-12 .75Z" opacity=".78"/></g>
+<text x="850" y="32" fill="#a2a9c3" font-size="13" font-weight="500" letter-spacing="0" text-anchor="end">229 · last 365 days · 2026-12-23</text>
 <g transform="translate(84.40 212.00)" fill="#22273a"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v2.00l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v2.00l-12 .75Z" opacity=".78"/></g>
 <g transform="translate(94.20 222.00)" fill="#22273a"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v2.00l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v2.00l-12 .75Z" opacity=".78"/></g>
 <g transform="translate(104.00 221.46)" fill="#524587"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v12.54l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v12.54l-12 .75Z" opacity=".78"/></g>
@@ -381,6 +380,7 @@
 <g transform="translate(759.60 139.36)" fill="#22273a"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v2.00l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v2.00l-12 .75Z" opacity=".78"/></g>
 <g transform="translate(769.40 125.78)" fill="#8761de"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v25.58l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v25.58l-12 .75Z" opacity=".78"/></g>
 <g transform="translate(779.20 159.36)" fill="#22273a"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v2.00l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v2.00l-12 .75Z" opacity=".78"/></g>
+<g transform="translate(789.00 169.36)" fill="#22273a"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v2.00l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v2.00l-12 .75Z" opacity=".78"/></g>
 <text x="37" y="203" fill="#a2a9c3" font-size="12" font-weight="500" letter-spacing="0" text-anchor="end">Mon</text>
 <text x="57" y="223" fill="#a2a9c3" font-size="12" font-weight="500" letter-spacing="0" text-anchor="end">Wed</text>
 <text x="77" y="243" fill="#a2a9c3" font-size="12" font-weight="500" letter-spacing="0" text-anchor="end">Fri</text>
