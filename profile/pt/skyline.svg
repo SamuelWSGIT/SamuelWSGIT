@@ -3,8 +3,7 @@
 <style>text{font-family:Consolas,Menlo,monospace}</style>
 <rect x="0.5" y="0.5" width="879" height="374" rx="12" fill="#11131b" stroke="#292d41"/>
 <text x="30" y="32" fill="#a78bfa" font-size="14" font-weight="700" letter-spacing="1.6" text-anchor="start">CONTRIBUIÇÕES · 3D</text>
-<text x="850" y="32" fill="#a2a9c3" font-size="13" font-weight="500" letter-spacing="0" text-anchor="end">229 · últimos 365 dias · 25/12/2026</text>
-<g transform="translate(104.00 221.46)" fill="#524587"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v12.54l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v12.54l-12 .75Z" opacity=".78"/></g>
+<text x="850" y="32" fill="#a2a9c3" font-size="13" font-weight="500" letter-spacing="0" text-anchor="end">228 · últimos 365 dias · 26/12/2026</text>
 <g transform="translate(113.80 242.00)" fill="#22273a"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v2.00l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v2.00l-12 .75Z" opacity=".78"/></g>
 <g transform="translate(68.55 181.18)" fill="#22273a"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v2.00l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v2.00l-12 .75Z" opacity=".78"/></g>
 <g transform="translate(78.35 191.18)" fill="#22273a"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v2.00l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v2.00l-12 .75Z" opacity=".78"/></g>
@@ -381,6 +380,7 @@
 <g transform="translate(789.00 169.36)" fill="#22273a"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v2.00l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v2.00l-12 .75Z" opacity=".78"/></g>
 <g transform="translate(798.80 179.36)" fill="#22273a"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v2.00l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v2.00l-12 .75Z" opacity=".78"/></g>
 <g transform="translate(808.60 189.36)" fill="#22273a"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v2.00l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v2.00l-12 .75Z" opacity=".78"/></g>
+<g transform="translate(818.40 199.36)" fill="#22273a"><path d="M0 0l12 -.75 8.8 9 -12 .75Z"/><path d="M0 0l8.8 9v2.00l-8.8 -9Z" opacity=".52"/><path d="M8.8 9l12 -.75v2.00l-12 .75Z" opacity=".78"/></g>
 <text x="37" y="203" fill="#a2a9c3" font-size="12" font-weight="500" letter-spacing="0" text-anchor="end">seg</text>
 <text x="57" y="223" fill="#a2a9c3" font-size="12" font-weight="500" letter-spacing="0" text-anchor="end">qua</text>
 <text x="77" y="243" fill="#a2a9c3" font-size="12" font-weight="500" letter-spacing="0" text-anchor="end">sex</text>
@@ -397,6 +397,6 @@
 <text x="160" y="352" fill="#a2a9c3" font-size="13" font-weight="500" letter-spacing="0" text-anchor="middle">máximo em um dia</text>
 <text x="440" y="331" fill="#22d3ee" font-size="22" font-weight="700" letter-spacing="0" text-anchor="middle">11</text>
 <text x="440" y="352" fill="#a2a9c3" font-size="13" font-weight="500" letter-spacing="0" text-anchor="middle">dias consecutivos</text>
-<text x="720" y="331" fill="#4ade80" font-size="22" font-weight="700" letter-spacing="0" text-anchor="middle">6,7</text>
+<text x="720" y="331" fill="#4ade80" font-size="22" font-weight="700" letter-spacing="0" text-anchor="middle">6,9</text>
 <text x="720" y="352" fill="#a2a9c3" font-size="13" font-weight="500" letter-spacing="0" text-anchor="middle">média por dia ativo</text>
 </svg>
